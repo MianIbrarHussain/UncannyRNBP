@@ -1,0 +1,26 @@
+module.exports = {
+  preset: 'react-native',
+  moduleFileExtensions: ['ts', 'tsx', 'js', 'jsx', 'json', 'node'],
+  testMatch: ['**/__tests__/**/*.(test|spec).(ts|tsx|js)'],
+  transformIgnorePatterns: [
+    'node_modules/(?!(react-native|@react-native|@react-navigation)/)',
+  ],
+  moduleNameMapper: {
+    '^@app/(.*)$': '<rootDir>/src/app/$1',
+    '^@features/(.*)$': '<rootDir>/src/features/$1',
+    '^@components$': '<rootDir>/src/components',
+    '^@components/(.*)$': '<rootDir>/src/components/$1',
+    '^@theme$': '<rootDir>/src/theme',
+    '^@theme/(.*)$': '<rootDir>/src/theme/$1',
+    '^@navigation/(.*)$': '<rootDir>/src/navigation/$1',
+    '^@services$': '<rootDir>/src/services',
+    '^@services/(.*)$': '<rootDir>/src/services/$1',
+    '^@store$': '<rootDir>/src/store',
+    '^@store/(.*)$': '<rootDir>/src/store/$1',
+    '^@hooks/(.*)$': '<rootDir>/src/hooks/$1',
+    '^@utils/(.*)$': '<rootDir>/src/utils/$1',
+    '^@constants$': '<rootDir>/src/constants',
+    '^@types$': '<rootDir>/src/types',
+    '^@config/(.*)$': '<rootDir>/src/config/$1',
+  },
+};
