@@ -37,7 +37,7 @@ export function HomeScreen() {
         Home
       </AppText>
       <AppText variant="body" style={{ marginBottom: theme.spacing.lg }}>
-        Boilerplate – theme, navigation, store, services, and toasts.
+        Uncanny RN Boilerplate – theme, navigation, store, services, and toasts.
       </AppText>
       <AppButton
         title={isLoading ? 'Loading…' : 'API demo'}
