@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository is a **team boilerplate** for React Native. It is intended to be used to **start new projects**: you create a fresh React Native app with the official CLI, then bring in only this repo’s **`src`** folder (and a few config files) so that **all other files stay fresh** and you install the **latest** versions of dependencies.
+This repository is a **team boilerplate** for React Native. **You do not clone this repo to start a project.** Instead, you create a **new** React Native app with the official CLI (using your project name from the start), then pull in only this repo’s **`src`** folder (and a few config files) via `git fetch` / `git checkout`. That way all other files stay from the official template and you install the **latest** versions of dependencies.
 
 The boilerplate provides:
 
@@ -23,16 +23,16 @@ Everything outside `src` in your new project (e.g. `android/`, `ios/`, Metro con
 
 Replace `MyNewApp` with your project name. The boilerplate repo URL is `git@github.com:MianIbrarHussain/UncannyRNBP.git`.
 
-### Step 1: Create a new React Native project (TypeScript)
+### Step 1: Create a new React Native project
 
-Use the official React Native CLI with the TypeScript template:
+Use the **current** official React Native CLI. New projects use TypeScript by default, so no template flag is needed. Use your real project name here (e.g. `MyNewApp`):
 
 ```bash
-npx react-native init MyNewApp --template react-native-template-typescript
+npx @react-native-community/cli@latest init MyNewApp
 cd MyNewApp
 ```
 
-This creates a new app with its own `package.json`, `android/`, `ios/`, and default `App.tsx`. All of that stays; we only add `src` and override a few root files.
+This creates a new app with its own name, `package.json`, `android/`, `ios/`, and default `App.tsx`. All of that stays; we only add `src` and override a few root files.
 
 ### Step 2: Copy only the `src` folder (and config files) from this boilerplate
 
@@ -97,8 +97,8 @@ PROJECT_NAME=MyNewApp
 BOILERPLATE_REPO=git@github.com:MianIbrarHussain/UncannyRNBP.git
 BOILERPLATE_BRANCH=main
 
-# Create new project
-npx react-native init "$PROJECT_NAME" --template react-native-template-typescript
+# Create new project (use your project name; TypeScript is default)
+npx @react-native-community/cli@latest init "$PROJECT_NAME"
 cd "$PROJECT_NAME"
 
 # Copy only src and config from boilerplate (no full clone)
@@ -131,15 +131,15 @@ Replace `npm install` with `yarn add` / `yarn add -D` for the boilerplate packag
 
 ---
 
-## Rename the app and bundle ID
+## Optional: Change display name or bundle ID
 
-After setup, give the new project its own app name and bundle/application ID:
+When you run `init MyNewApp`, the app is already named and has a default bundle ID. If you want a different **display name** or **bundle/application ID** (e.g. `com.company.myapp`), run this from the project root after setup:
 
 ```bash
 npx react-native-rename "My App" -b com.company.myapp
 ```
 
-Replace `"My App"` with the display name and `com.company.myapp` with your bundle ID (e.g. `com.acme.mynewapp`). Run this from the project root so each new project is properly configured.
+Replace `"My App"` with the display name and `com.company.myapp` with your bundle ID. This is optional; only use it when you need to override what the init command created.
 
 ---
 
